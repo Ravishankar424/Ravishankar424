@@ -46,14 +46,13 @@ My goal is to build secure, innovative, and impactful digital solutions that mak
 ---
 
 ## 📫 Connect With Me  
-🌐 **LinkedIn:** [linkedin.com/in/ravishankar-kushwaha](https://linkedin.com/in/ravishankar-kushwaha)  
-🐦 **Twitter/X:** [twitter.com/ravishankartj](https://twitter.com/ravishankartj) *(optional)*  
-📧 **Email:** ravishankarkushwaha@example.com *(replace with your real one)*  
+🌐 **LinkedIn:** https://www.linkedin.com/in/ravishankar-kushwaha-778911391
+📧 **Email:** rs6816635@gmail.com 
 
 ---
 
 ## 💬 Quote I Believe In  
-> *"Dream big, learn daily, and secure your digital tomorrow."* 🚀
+ *"Dream big, learn daily, and secure your digital tomorrow."* 🚀
 
 ---
 
